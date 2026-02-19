@@ -1,6 +1,8 @@
 import json
 import requests
 
+import utils.transport
+import utils.session
 url = "http://127.0.0.1:8000/diabetics_prediction"
 input_data = {
     'Pregnancies': 1,
